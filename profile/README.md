@@ -10,7 +10,7 @@ We build practical mobile apps, custom websites, and automation tools for local 
 ### Tech Stack
 `Flutter` • `Dart` • `Android (Java)` • `WordPress` • `WooCommerce` • `SQLite` • `Git & GitHub`
 
-### Our Work
+### Apps & Projects
 
 <details>
   <summary><b>📱 Mobile Apps (Click to view)</b></summary>
