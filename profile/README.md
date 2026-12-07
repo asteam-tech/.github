@@ -10,5 +10,25 @@ We build practical mobile apps, custom websites, and automation tools for local 
 ### Tech Stack
 `Flutter` • `Dart` • `Android (Java)` • `WordPress` • `WooCommerce` • `SQLite` • `Git & GitHub`
 
-### Featured Release
-* **[BolKhata Android App](https://github.com/asteam-tech/bolkhata-app)** — Official releases and updates for our digital khata app.
+### Our Work
+
+<details>
+  <summary><b>📱 Mobile Apps (Click to view)</b></summary>
+  <br>
+  
+| App Name | Description | Link |
+| :--- | :--- | :--- |
+| **BolKhata** | Digital Udhaar & Khata app for shopkeepers | [Download APK](https://github.com/asteam-tech/bolkhata-app/releases/latest) |
+| **Coming Soon** | Next Flutter / Android app | — |
+
+</details>
+
+<details>
+  <summary><b>🌐 Websites & E-Commerce (Click to view)</b></summary>
+  <br>
+
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **Medical Store Ordering System** | WordPress/WooCommerce store with automated order alerts | Private Client Project |
+
+</details>
