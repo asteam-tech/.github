@@ -32,3 +32,8 @@ We build practical mobile apps, custom websites, and automation tools for local 
 | **Medical Store Ordering System** | WordPress/WooCommerce store with automated order alerts | Private Client Project |
 
 </details>
+### Contact / Work With Us
+Want a custom Android app, WordPress/WooCommerce website, or medical/shop ordering system for your business? Reach out directly:
+
+* **WhatsApp:** [Chat on WhatsApp](https://wa.me/918923383606?text=Hi%20AS%20Tech%20Team%2C%20I%20am%20interested%20in%20getting%20an%20app%2Fwebsite%20built.)
+
