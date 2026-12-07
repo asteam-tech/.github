@@ -1,4 +1,4 @@
-# Hi, we're AS Team Tech
+# Hi, we're AS Tech Team
 
 We build practical mobile apps, custom websites, and automation tools for local businesses and digital creators.
 
@@ -32,6 +32,8 @@ We build practical mobile apps, custom websites, and automation tools for local 
 | **Medical Store Ordering System** | WordPress/WooCommerce store with automated order alerts | Private Client Project |
 
 </details>
+</details>
+
 ### Contact / Work With Us
 Want a custom Android app, WordPress/WooCommerce website, or medical/shop ordering system for your business? Reach out directly:
 
